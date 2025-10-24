@@ -146,9 +146,9 @@ This project successfully demonstrates real-time data handling, user authenticat
 ## 👨‍💻 Author
 **Vasantha Kumar**  
 ## Contact
-- GitHub: [VasanthaKumar1980](https://github.com/VasanthaKumar1980)  
+- GitHub: asha2004Kingson 
 - Netlify: [Live Demo](https://realtimestockticker.netlify.app/)  
-- Email: vk042966@gmail.com
+- Email: 
 
 
 ---
